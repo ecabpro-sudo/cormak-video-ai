@@ -10,11 +10,11 @@ Open [Kimi Code CLI](https://moonshotai.github.io/kimi-code/en/guides/getting-st
 
 ```text
 /plugins install https://github.com/ecabpro-sudo/cormak-video-ai/tree/main/kimi
-/reload
+/new
 /mcp
 ```
 
-Use `/mcp-config login cormak-video` when the server asks for OAuth. Finish browser sign-in, choose the Cormak scopes and set credit caps if you intend to generate video. Keep caps at zero for read-only checks. Kimi handles your model connection independently.
+Use `/mcp-config login plugin-cormak-video-ai:cormak-video` when the server asks for OAuth. Finish browser sign-in, choose the Cormak scopes and set credit caps if you intend to generate video. Keep caps at zero for read-only checks. Kimi handles your model connection independently.
 
 | Command | Example |
 | --- | --- |

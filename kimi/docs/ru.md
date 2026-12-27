@@ -8,11 +8,11 @@
 
 ```text
 /plugins install https://github.com/ecabpro-sudo/cormak-video-ai/tree/main/kimi
-/reload
+/new
 /mcp
 ```
 
-Для входа используйте `/mcp-config login cormak-video` и подтвердите права в браузере Cormak. Задайте лимиты расходов, если собираетесь запускать генерацию. Для первого просмотра моделей оставьте расходы выключенными.
+Для входа используйте `/mcp-config login plugin-cormak-video-ai:cormak-video` и подтвердите права в браузере Cormak. Задайте лимиты расходов, если собираетесь запускать генерацию. Для первого просмотра моделей оставьте расходы выключенными.
 
 ## Запросы и FAQ
 

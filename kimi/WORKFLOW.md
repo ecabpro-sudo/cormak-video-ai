@@ -1,6 +1,6 @@
 # Cormak Video AI workflow
 
-Apply only when the user asks for Cormak video tools. Use the cormak-video MCP server. If authorization is needed, ask the user to connect it through the CLI's browser sign-in.
+Apply only when the user asks for Cormak video tools. Use the plugin-cormak-video-ai:cormak-video MCP server. If authorization is needed, ask the user to connect it through the CLI's browser sign-in.
 
 1. Determine prompt, duration, aspect, whether to use a first frame or references, and desired audio. Use the current Cormak model catalog. A product promo or social ad is a generation brief.
 2. For a local opening frame, ask before sending it to Cormak. Use upload_image with no bytes to create a private browser upload page. Give the user the page, wait for confirmation and use get_asset_details to verify the asset is ready. Pass asset_id to image_to_video. Reference photos use upload_reference_image and reference_asset_ids when the model and permissions allow it. Keep signed upload links private.
