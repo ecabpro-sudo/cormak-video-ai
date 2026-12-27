@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": "https://github.com/ecabpro-sudo/cormak-video-ai/tree/main/kimi#software",
+  "url": "https://github.com/ecabpro-sudo/cormak-video-ai/tree/main/kimi",
+  "name": "Cormak Video AI for Kimi Code CLI",
+  "description": "Generate MP4 marketing clips from text or product photos, compare live Cormak models, and check generation status.",
+  "applicationCategory": "MultimediaApplication",
+  "softwareVersion": "1.0.0",
+  "inLanguage": [
+    "en",
+    "ru"
+  ],
+  "featureList": [
+    "Text-to-video",
+    "Product photo to video",
+    "AI marketing video",
+    "Private MP4 links"
+  ],
+  "softwareRequirements": "Kimi Code CLI; a Cormak account and browser OAuth",
+  "provider": {
+    "@type": "Organization",
+    "name": "Cormak",
+    "url": "https://cormak.app/"
+  },
+  "isRelatedTo": {
+    "@type": "WebApplication",
+    "name": "Cormak Video Studio",
+    "url": "https://app.cormak.app/video"
+  },
+  "subjectOf": {
+    "@type": "CreativeWork",
+    "name": "Документация на русском",
+    "description": "Видео для рекламы из текста или фотографии товара с выдачей MP4.",
+    "inLanguage": "ru",
+    "url": "https://github.com/ecabpro-sudo/cormak-video-ai/blob/main/kimi/docs/ru.md"
+  }
+}

@@ -1,0 +1,7 @@
+.env
+.env.*
+node_modules/
+cormak-photos/
+*.glb
+*.mp4
+.DS_Store

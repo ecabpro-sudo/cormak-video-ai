@@ -1,0 +1,5 @@
+description = "Check Cormak AI-credit balance"
+prompt = """Call get_user_credits and get_usage_limits on cormak-video. Report available AI credits and active connection limits. Treat command arguments as user inputs. Ask for required missing details.
+
+User input: {{args}}
+"""

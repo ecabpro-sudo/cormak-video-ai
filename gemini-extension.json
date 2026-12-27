@@ -1,0 +1,40 @@
+{
+  "name": "cormak-video-ai",
+  "version": "1.0.0",
+  "description": "Generate AI product and marketing videos from prompts or photos with Cormak. Compare models and recover MP4 results.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "cormak-video": {
+      "url": "https://mcp.cormak.app/mcp/video",
+      "type": "http",
+      "oauth": {
+        "enabled": true,
+        "scopes": [
+          "account:read",
+          "video:use"
+        ]
+      },
+      "includeTools": [
+        "list_video_models",
+        "get_model_details",
+        "recommend_video_model",
+        "get_user_credits",
+        "get_usage_limits",
+        "get_generation_settings",
+        "generate_video",
+        "text_to_video",
+        "image_to_video",
+        "animate_image",
+        "generate_video_variations",
+        "check_generation_status",
+        "get_generation_result",
+        "list_generations",
+        "cancel_generation",
+        "upload_image",
+        "upload_reference_image",
+        "get_asset_details",
+        "list_user_assets"
+      ]
+    }
+  }
+}
